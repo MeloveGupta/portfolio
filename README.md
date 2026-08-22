@@ -114,13 +114,6 @@ Ensure you have [Node.js](https://nodejs.org) (v18.0 or higher) and `npm` instal
 
 All portfolio content is driven exclusively through [`app/data/portfolio.json`](app/data/portfolio.json).
 
-To update your portfolio:
-1. Open [`app/data/portfolio.json`](app/data/portfolio.json).
-2. Modify text, experience items, project descriptions, skills, or social links.
-3. Save the file - both the visual UI and the AI Agent Markdown view update automatically.
-
-No changes to TSX components or layout logic are required!
-
 ---
 
 <div align="center">

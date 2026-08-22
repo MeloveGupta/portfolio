@@ -1,11 +1,9 @@
 "use client";
 
 import { GitHubCalendar } from "react-github-calendar";
-import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 
 export function GithubGraph({ username }: { username: string }) {
-    const { theme } = useTheme();
     const [mounted, setMounted] = useState(false);
 
     useEffect(() => {
@@ -15,14 +13,14 @@ export function GithubGraph({ username }: { username: string }) {
     if (!mounted) return null;
 
     return (
-        <div className="w-full overflow-x-auto pb-4 scrollbar-hide">
-            <div className="flex min-w-max justify-center text-xs px-4">
+        <div className="w-full flex justify-center py-2 overflow-hidden">
+            <div className="flex justify-center text-xs scale-[0.72] sm:scale-100 origin-center">
                 <GitHubCalendar
                     username={username}
-                    colorScheme={theme === "dark" ? "dark" : "light"}
-                    blockSize={10}
+                    colorScheme="dark"
+                    blockSize={12}
                     blockMargin={4}
-                    fontSize={12}
+                    fontSize={14}
                 />
             </div>
         </div>

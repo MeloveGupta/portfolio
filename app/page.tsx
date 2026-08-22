@@ -7,7 +7,6 @@ import { useTheme } from "next-themes";
 import { QRCodeSVG } from "qrcode.react";
 import { QrCode, X, User, Bot, Code2, ArrowUpRight, Copy, Check } from "lucide-react";
 
-import { ThemeToggle } from "./components/ThemeToggle";
 import { Reveal } from "./components/Reveal";
 import { Icon } from "./components/icons";
 import { SectionRenderer, type PortfolioData } from "./components/sections/registry";
@@ -61,11 +60,6 @@ export default function Home() {
 
   return (
     <div className="relative flex min-h-screen flex-col items-center bg-white dark:bg-black px-3 pt-16 text-black dark:text-white selection:bg-black dark:selection:bg-white selection:text-white dark:selection:text-black pb-32 sm:px-4 sm:pt-24 sm:pb-40 overflow-x-hidden transition-colors duration-300">
-      {/* Theme Toggle in Top Right */}
-      <div className="fixed top-6 right-6 z-50">
-        <ThemeToggle />
-      </div>
-
       <AnimatePresence mode="wait">
         {mode === "agent" ? (
           /* Agent Mode - Markdown View */
@@ -75,7 +69,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.35, ease: "easeOut" }}
-            className="flex w-full max-w-4xl flex-col items-start text-left px-4 sm:px-0"
+            className="flex w-full max-w-5xl flex-col items-start text-left px-4 sm:px-0"
           >
             <button
               onClick={copyMarkdown}
@@ -96,7 +90,7 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.35, ease: "easeOut" }}
-            className="flex w-full max-w-4xl flex-col items-center text-center"
+            className="flex w-full max-w-5xl flex-col items-center text-center"
           >
             {/* Featured pill: small, first thing seen, links to the featured page */}
             {portfolio.meta.featured && (
@@ -159,9 +153,8 @@ export default function Home() {
             title={`Switch to ${mode === "human" ? "agent" : "human"} mode`}
           >
             <div
-              className={`flex h-5 w-5 transform items-center justify-center rounded-full bg-white dark:bg-white shadow-sm transition duration-200 ease-in-out ${
-                mode === "agent" ? "translate-x-5" : "translate-x-0"
-              }`}
+              className={`flex h-5 w-5 transform items-center justify-center rounded-full bg-white dark:bg-white shadow-sm transition duration-200 ease-in-out ${mode === "agent" ? "translate-x-5" : "translate-x-0"
+                }`}
             >
               {mode === "human" ? (
                 <User className="h-3 w-3 text-black" />

@@ -87,7 +87,7 @@ export function ContactSection({
 
           {/* Right: illustration */}
           {data.image && (
-            <div className="shrink-0 self-start sm:self-center">
+            <div className="shrink-0 self-center mx-auto">
               <div className="relative w-56 sm:w-64 h-56 sm:h-64 rounded-2xl overflow-hidden">
                 <Image
                   src={data.image}

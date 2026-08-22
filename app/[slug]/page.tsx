@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight, Sparkles } from "lucide-react";
 
-import { ThemeToggle } from "../components/ThemeToggle";
 import { Inline } from "../components/RichText";
 import { CopyEssayButton } from "../components/essay/CopyEssayButton";
 import { getPost, posts } from "../data/posts";
@@ -36,11 +35,6 @@ export default async function PostPage({
 
   return (
     <div className="relative flex min-h-screen flex-col items-center bg-white dark:bg-black px-3 pt-16 text-black dark:text-white selection:bg-black dark:selection:bg-white selection:text-white dark:selection:text-black pb-32 sm:px-4 sm:pt-24 sm:pb-40 overflow-x-hidden transition-colors duration-300">
-      {/* Theme Toggle in Top Right */}
-      <div className="fixed top-6 right-6 z-50">
-        <ThemeToggle />
-      </div>
-
       <main className="flex w-full max-w-2xl flex-col text-left">
         {/* Header */}
         <Link
