@@ -1,102 +1,130 @@
-# Melove Gupta — Personal Portfolio 🚀
+<div align="center">
 
-A modern, fast, data-driven personal portfolio website built with **Next.js 16**, **TypeScript**, **Tailwind CSS v4**, and **Framer Motion**.
+# ⚡ Melove Gupta — Portfolio & Engineering Showcase
 
-🌐 **Live Website:** [melove-gupta.vercel.app](https://melove-gupta.vercel.app)
+**A high-performance, data-driven personal website and AI-agent interface.**
 
----
+[![Next.js 16](https://img.shields.io/badge/Next.js-16.1-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deploys_Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://melove-gupta.vercel.app)
 
-## Features
+[🌐 Live Portfolio](https://melove-gupta.vercel.app) • [💼 LinkedIn](https://www.linkedin.com/in/melovegupta) • [🐦 X / Twitter](https://x.com/meloovegupta) • [📦 GitHub](https://github.com/MeloveGupta)
 
-- 🎨 **Human Mode:** Sleek visual interface featuring dark mode support, subtle animations, interactive tech stack cards, and collapsible experience items.
-- 🤖 **Agent Mode:** One-click toggle switch in the bottom navigation bar that instantly renders the entire portfolio as structured Markdown text, optimized for LLMs, scrapers, and AI agents.
-- ⚙️ **Single-Source Data Architecture:** 100% of the portfolio content lives in [`app/data/portfolio.json`](app/data/portfolio.json). Both the visual UI and the Agent Mode Markdown generator (`generateMarkdown.ts`) derive dynamically from this JSON.
-- 📈 **Interactive GitHub Activity Graph:** Embedded contribution calendar rendered via `react-github-calendar`.
-- 📱 **QR Code Sharing:** Built-in modal in the navigation bar to generate instant shareable QR codes carrying user theme preferences.
-- 📄 **Dynamic SEO & Metadata:** Dynamically generated sitemap (`sitemap.xml`), robots config (`robots.txt`), and OpenGraph / Twitter preview cards.
-
----
-
-## Tech Stack
-
-- **Framework:** [Next.js 16 (App Router)](https://nextjs.org)
-- **Styling:** [Tailwind CSS v4](https://tailwindcss.com), Framer Motion
-- **Language:** TypeScript
-- **Deployment:** Vercel
+</div>
 
 ---
 
-## Project Structure
+## 💡 Overview
+
+This project is a modern, single-source-of-truth portfolio built for **Melove Gupta**. Designed with clean dark/light mode UI components, fluid micro-interactions, responsive containers, and an **Agent Mode** toggle that converts the entire site into structured, AI-consumable Markdown.
+
+### Key Highlights
+
+- ⚡ **Dual Engine Modes:**
+  - **Human Mode:** Sleek visual UI featuring glassmorphism elements, dark mode toggles, expandable experience cards, and interactive tech stack categories.
+  - **Agent Mode:** Instant single-click toggle rendering the entire portfolio as machine-readable Markdown for LLMs and scrapers.
+- 🎯 **Single Source of Truth:** 100% of all personal content, experience history, projects, skills, education, and links live strictly in [`app/data/portfolio.json`](app/data/portfolio.json).
+- 🛠️ **Open Source & Projects Spotlight:** Built-in section models showcasing contributions to **CNCF OpenTelemetry** and **LibreOffice**, low-level **Bitcoin byte-parsers**, and **Citation-Grounded Legal RAG** architectures.
+- 📊 **GitHub Activity Calendar:** Interactive contribution heatmaps powered by `react-github-calendar`.
+- 📲 **Theme-Aware QR Code Modal:** Embedded modal in the floating island navbar generating real-time shareable QR codes that maintain user theme preferences across devices.
+- 🚀 **SEO & AI Integration:** Automated dynamic sitemap (`sitemap.xml`), crawler configuration (`robots.txt`), OpenGraph meta cards, and structured [`llm.txt`](public/llm.txt).
+
+---
+
+## 🛠️ Tech Stack & Architecture
+
+### Core Stack
+- **Framework:** Next.js 16 (App Router)
+- **UI & Animations:** React 19, Framer Motion, Lucide Icons, Simple Icons
+- **Styling:** Tailwind CSS v4, Vanilla CSS Design Tokens
+- **Analytics:** Vercel Analytics
+
+### Project Directory Structure
 
 ```
+my-portfolio/
 ├── app/
 │   ├── components/
-│   │   ├── sections/          # Modular section components
-│   │   │   ├── registry.tsx   # Dynamic section type mapping & renderer
-│   │   │   ├── Hero.tsx
-│   │   │   ├── ExperienceSection.tsx
-│   │   │   ├── TechStackSection.tsx
-│   │   │   ├── ExpandableCardSection.tsx
-│   │   │   ├── ProjectSection.tsx
-│   │   │   ├── EducationSection.tsx
-│   │   │   ├── GithubSection.tsx
-│   │   │   ├── PublicationsSection.tsx
-│   │   │   ├── ThoughtsSection.tsx
-│   │   │   └── ContactSection.tsx
-│   │   ├── ExpandableExperienceItem.tsx
-│   │   ├── GithubGraph.tsx
-│   │   ├── RichText.tsx       # Inline markdown & formatting parser
-│   │   ├── Collapsible.tsx    # Smooth height-overflow toggles
-│   │   └── icons.tsx          # Icon registry mapping
+│   │   ├── sections/                 # Modular section UI components
+│   │   │   ├── registry.tsx          # Discriminated section union & renderer
+│   │   │   ├── Hero.tsx              # Hero profile & live time widget
+│   │   │   ├── ExperienceSection.tsx # Open source & featured experience card
+│   │   │   ├── TechStackSection.tsx  # Skill category badges & icons
+│   │   │   ├── ExpandableCardSection.tsx # Detailed project & community cards
+│   │   │   ├── ProjectSection.tsx    # Featured work-in-progress section
+│   │   │   ├── EducationSection.tsx  # Academic background
+│   │   │   ├── GithubSection.tsx     # GitHub activity graph integration
+│   │   │   └── ContactSection.tsx    # Call-to-action & contact buttons
+│   │   ├── ExpandableExperienceItem.tsx # Collapsible experience rows
+│   │   ├── GithubGraph.tsx           # GitHub calendar wrapper
+│   │   ├── RichText.tsx              # Markdown inline link & formatting parser
+│   │   ├── Collapsible.tsx           # Smooth overflow height toggles
+│   │   └── icons.tsx                 # Icon registry mapping
 │   ├── data/
-│   │   ├── portfolio.json     # SINGLE SOURCE OF TRUTH content
-│   │   └── generateMarkdown.ts# Converts JSON to Agent Mode Markdown
-│   ├── page.tsx               # Main layout container
-│   ├── layout.tsx             # Root HTML layout & dynamic metadata
-│   ├── sitemap.ts             # Dynamic sitemap generator
-│   └── robots.ts              # Search crawler rules
-├── public/                    # Assets & static images (me.png, otel.png, llm.txt, etc.)
+│   │   ├── portfolio.json            # 📌 SINGLE SOURCE OF TRUTH
+│   │   ├── generateMarkdown.ts       # Converts JSON to Agent Mode Markdown
+│   │   └── postHelpers.ts            # Blog & helper utilities
+│   ├── layout.tsx                    # Root HTML layout & SEO metadata
+│   ├── page.tsx                      # Main application page & view switcher
+│   ├── sitemap.ts                    # Dynamic sitemap generator
+│   └── robots.ts                     # Search engine crawler config
+├── public/                           # Static assets, logos, and llm.txt
+├── README.md                         # Project documentation
 └── package.json
 ```
 
 ---
 
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 
-Ensure you have **Node.js** (v18 or newer) installed.
+Ensure you have [Node.js](https://nodejs.org) (v18.0 or higher) and `npm` installed.
 
 ### Installation
 
-```bash
-# Clone the repository
-git clone https://github.com/MeloveGupta/portfolio.git
-cd portfolio/my-portfolio
+1. **Clone the repository:**
+   ```bash
+   git clone git@github.com:MeloveGupta/meloove-portfolio.git
+   cd meloove-portfolio/my-portfolio
+   ```
 
-# Install dependencies
-npm install
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-# Run the local development server
-npm run dev
-```
+3. **Start local development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Open [http://localhost:3000](http://localhost:3000) in your browser to view the application.
-
-### Building for Production
-
-```bash
-# Generate production build
-npm run build
-
-# Start production server
-npm run start
-```
+4. **Verify production build:**
+   ```bash
+   npm run build
+   npm run start
+   ```
 
 ---
 
-## Content Management
+## ⚙️ Content Management Guide
 
-To update any text, experiences, projects, skills, or links, simply edit [`app/data/portfolio.json`](app/data/portfolio.json). No component edits or structural changes are required.
+All portfolio content is driven exclusively through [`app/data/portfolio.json`](app/data/portfolio.json).
 
-Both the visual UI and the AI Agent Markdown view update synchronously upon modifying the JSON file.
+To update your portfolio:
+1. Open [`app/data/portfolio.json`](app/data/portfolio.json).
+2. Modify text, experience items, project descriptions, skills, or social links.
+3. Save the file — both the visual UI and the AI Agent Markdown view update automatically.
+
+No changes to TSX components or layout logic are required!
+
+---
+
+<div align="center">
+
+Made with ❤️ by **Melove Gupta** • Powered by Next.js & Vercel
+
+</div>
