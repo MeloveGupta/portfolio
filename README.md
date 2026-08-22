@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Melove Gupta - Portfolio & Engineering Showcase
+# Melove Gupta - Portfolio & Engineering Showcase
 
 **A high-performance, data-driven personal website and AI-agent interface.**
 
