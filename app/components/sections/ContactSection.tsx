@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { SectionShell } from "../SectionShell";
 import { Icon } from "../icons";
 import { WaterImage } from "../WaterImage";
@@ -40,10 +41,13 @@ export function ContactSection({
             {/* Primary CTAs */}
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               {data.ctas.map((cta) => (
-                <a
+                <motion.a
                   key={cta.label}
                   href={cta.href}
                   {...(cta.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  whileHover={{ y: -2 }}
+                  whileTap={{ scale: 0.97 }}
+                  transition={{ type: "spring", duration: 0.2, bounce: 0 }}
                   className={
                     cta.primary
                       ? "inline-flex items-center justify-center gap-2 rounded-lg bg-black dark:bg-white px-5 py-3 text-sm font-semibold text-white dark:text-black transition-opacity hover:opacity-90"
@@ -52,7 +56,7 @@ export function ContactSection({
                 >
                   <Icon name={cta.icon} className="h-4 w-4" />
                   {cta.label}
-                </a>
+                </motion.a>
               ))}
             </div>
 
@@ -63,16 +67,19 @@ export function ContactSection({
               </p>
               <div className="flex flex-wrap items-center gap-2">
                 {socials.map((social) => (
-                  <a
+                  <motion.a
                     key={social.label}
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={social.label}
+                    whileHover={{ y: -2, scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    transition={{ type: "spring", duration: 0.2, bounce: 0 }}
                     className="flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 dark:border-gray-700 text-gray-500 dark:text-gray-400 transition-colors hover:border-black dark:hover:border-white hover:text-black dark:hover:text-white"
                   >
                     <Icon name={social.icon} className="h-4 w-4" />
-                  </a>
+                  </motion.a>
                 ))}
               </div>
             </div>
@@ -81,7 +88,11 @@ export function ContactSection({
           {/* Right: illustration card */}
           {data.image && (
             <div className="shrink-0 self-start sm:self-center">
-              <div className="relative rotate-2 hover:rotate-0 transition-transform duration-300 ease-out">
+              <motion.div
+                whileHover={{ rotate: 0, scale: 1.03 }}
+                transition={{ type: "spring", duration: 0.4, bounce: 0.1 }}
+                className="relative rotate-2 cursor-pointer"
+              >
                 {/* Card shadow layers for depth */}
                 <div className="absolute inset-0 rounded-2xl bg-gray-200 dark:bg-gray-700 translate-x-1.5 translate-y-1.5" />
                 <div className="relative rounded-2xl overflow-hidden w-56 sm:w-64 aspect-square border border-gray-200 dark:border-gray-700 shadow-md">
@@ -89,7 +100,7 @@ export function ContactSection({
                   {/* Subtle overlay for dark mode blend */}
                   <div className="absolute inset-0 bg-black/0 dark:bg-black/10 pointer-events-none" />
                 </div>
-              </div>
+              </motion.div>
             </div>
           )}
 

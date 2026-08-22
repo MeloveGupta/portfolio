@@ -105,21 +105,24 @@ export function TechStackSection({ title, data }: { title: string; data: TechSta
                     </h3>
                     <div className="grid grid-cols-1 gap-2">
                       {category.skills.map((skill) => (
-                        <div
+                        <motion.div
                           key={skill.name}
-                          className="group flex items-center gap-3 rounded-lg border border-transparent p-2 transition-all hover:border-gray-100 dark:hover:border-zinc-800 hover:bg-gray-50/50 dark:hover:bg-zinc-900/50"
+                          whileHover={{ x: 3, scale: 1.01 }}
+                          whileTap={{ scale: 0.99 }}
+                          transition={{ type: "spring", duration: 0.25, bounce: 0 }}
+                          className="group flex items-center gap-3 rounded-lg border border-transparent p-2 transition-colors hover:border-gray-100 dark:hover:border-zinc-800 hover:bg-gray-50/50 dark:hover:bg-zinc-900/50 cursor-pointer"
                         >
-                          <div className="h-5 w-5 shrink-0 transition-all duration-300">
+                          <div className="h-5 w-5 shrink-0 transition-transform duration-200 group-hover:scale-110">
                             <TechIcon
                               slug={skill.slug}
                               name={skill.name}
-                              className="h-full w-full object-contain opacity-70 group-hover:opacity-100 transition-all duration-300"
+                              className="h-full w-full object-contain opacity-70 group-hover:opacity-100 transition-opacity duration-200"
                             />
                           </div>
                           <span className="text-sm font-medium text-gray-500 dark:text-gray-400 group-hover:text-black dark:group-hover:text-white transition-colors">
                             {skill.name}
                           </span>
-                        </div>
+                        </motion.div>
                       ))}
                     </div>
                   </div>

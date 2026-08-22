@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { motion } from "framer-motion";
 import { Inline } from "../RichText";
 
 export interface HeroData {
@@ -33,8 +34,8 @@ export function Hero({ data, time }: { data: HeroData; time: string }) {
 
       {/* Phonetic Pronunciation + local time */}
       <div className="mb-8 flex flex-wrap items-center justify-center gap-2 text-xs text-gray-400 dark:text-gray-500 sm:text-sm">
-        <span>{data.phonetic}</span>
-        <span className="text-gray-300 dark:text-gray-700">•</span>
+        {data.phonetic && <span>{data.phonetic}</span>}
+        {data.phonetic && <span className="text-gray-300 dark:text-gray-700">•</span>}
         <span>{data.noun}</span>
         <span className="text-gray-300 dark:text-gray-700">•</span>
         <div className="flex items-center gap-2">

@@ -20,15 +20,14 @@ export function Reveal({
   return (
     <motion.div
       className={`w-full ${className}`}
-      initial={{ opacity: 0, y: 32, scale: 0.985, filter: "blur(12px)" }}
-      whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-      viewport={{ once: true, amount: 0.15 }}
+      initial={{ opacity: 0, y: 20, filter: "blur(6px)" }}
+      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      viewport={{ once: true, amount: 0.12 }}
       transition={{
-        duration: 0.9,
+        duration: 0.45,
         delay,
-        ease: [0.22, 1, 0.36, 1],
-        // sharpen a touch faster than it travels, so it reads as a focus-pull
-        filter: { duration: 1.1, delay, ease: [0.22, 1, 0.36, 1] },
+        ease: [0.16, 1, 0.3, 1],
+        filter: { duration: 0.35, delay },
       }}
     >
       {children}
