@@ -3,7 +3,7 @@ import { posts } from './data/posts'
 import portfolioJson from './data/portfolio.json'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = portfolioJson.meta.siteUrl || 'https://melove-gupta.vercel.app'
+    const baseUrl = portfolioJson.meta.siteUrl || 'https://melovegupta.tech'
 
     return [
         {

@@ -8,9 +8,9 @@
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deploys_Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://melove-gupta.vercel.app)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deploys_Live-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://melovegupta.tech)
 
-[Live Portfolio](https://melove-gupta.vercel.app) • [LinkedIn](https://www.linkedin.com/in/melovegupta) • [X / Twitter](https://x.com/meloovegupta) • [GitHub](https://github.com/MeloveGupta)
+[Live Portfolio](https://melovegupta.tech) • [LinkedIn](https://www.linkedin.com/in/melovegupta) • [X / Twitter](https://x.com/meloovegupta) • [GitHub](https://github.com/MeloveGupta)
 
 </div>
 
