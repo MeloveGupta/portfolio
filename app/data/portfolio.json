@@ -34,8 +34,8 @@
           "tz": "Asia/Kolkata"
         },
         "intro": [
-          "a [software developer](https://en.wikipedia.org/wiki/Software_developer) and [full-stack developer](https://en.wikipedia.org/wiki/Full-stack_developer)",
-          "a [polymath-in-progress](https://en.wikipedia.org/wiki/Polymath) - equal parts product builder and open-source contributor."
+          "a software developer and full-stack developer",
+          "i'm also a CS undergrad student and i spend most of my free time inside codebases that i didn't write. over the past year that's meant a floating-point bug in LibreOffice organization and an instrumentation watcher for CNCF's OpenTelemetry organization"
         ]
       }
     },
