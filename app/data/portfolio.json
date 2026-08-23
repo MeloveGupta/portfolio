@@ -27,15 +27,15 @@
       "data": {
         "image": "/me.png",
         "name": "Melove Gupta",
-        "phonetic": "",
-        "noun": "Software Engineer",
+        "phonetic": "/miː lʌv ˈɡuːptə/",
+        "noun": "noun",
         "timezone": {
           "label": "IST",
           "tz": "Asia/Kolkata"
         },
         "intro": [
-          "I’m a CS undergrad student who spends most of his free time inside codebases that I didn’t write. Over the past year that’s meant a floating-point bug in LibreOffice, an instrumentation watcher for CNCF’s OpenTelemetry organization, a Bitcoin block parser built from raw bytes, and a citation-grounded RAG system for Indian Law.",
-          "What I am good at right now is making systems technically correct, parsers that handle edge cases, retrieval pipelines that don’t hallucinate citations, code that survives review from people who’ve maintained a project for a decade."
+          "a [software developer](https://en.wikipedia.org/wiki/Software_developer) and [full-stack developer](https://en.wikipedia.org/wiki/Full-stack_developer)",
+          "a [polymath-in-progress](https://en.wikipedia.org/wiki/Polymath) - equal parts product builder and open-source contributor."
         ]
       }
     },
@@ -53,10 +53,10 @@
           "body": [
             {
               "list": [
-                "Fixed a Faro SDK defect that unconditionally routed telemetry to a hardcoded production collector during local development, eliminating CORS failures across every application route.",
-                "Built a JavaScript instrumentation watcher from scratch, mirroring the existing Java and Collector watcher architectures to produce 46 registry entries, iterated through 16 rounds of maintainer review before merge.",
-                "Diagnosed a component-card overflow on mobile viewports via DevTools, traced it to an unconstrained grid layout, and shipped a targeted fix.",
-                "Authored contributor onboarding docs covering watcher architecture, CI wiring, merged 22+ PRs total while collaborating directly with CNCF maintainers at Grafana Labs."
+                "Built a new monitoring tool for JavaScript projects from scratch, modeled on an existing tool built for Java, that automatically tracks 46 entries in the project's registry, and went through 16 rounds of maintainer review before it was merged.",
+                "Fixed a bug in the Faro monitoring SDK that was sending local development data to the live production server by mistake, causing browser security (CORS) errors across the entire application.",
+                "Found and fixed a display bug that broke the layout on mobile phones, tracing it back to a webpage grid that wasn't sized properly for smaller screens.",
+                "Wrote onboarding documentation to help future contributors ramp up faster, and merged 22+ pull requests overall while collaborating directly with maintainers from Grafana Labs."
               ]
             }
           ]
@@ -71,8 +71,8 @@
             "body": [
               {
                 "list": [
-                  "Fixed tdf#55960, a Calc bug open since 2012 where linear-sequence auto-fill accumulated IEEE 754 floating-point drift in nStartVal + nStepValue * nIndex (e.g., returning 0.6999999999999996 instead of 0.7) applied rtl::math::approxValue() to snap computed values to expected results and added a regression unit test, merged across two files after seven patch sets and later cherry-picked into a downstream release branch.",
-                  "Diagnosed cross-component regressions across Writer, Calc, and Impress by tracing execution paths through the rendering engine, UI toolkit, and document model before scoping and submitting fixes."
+                  "Fixed a 12-year-old bug (tdf#55960) in LibreOffice Calc where auto-filling a column with a repeating number pattern produced tiny rounding errors instead of clean values (e.g., 0.6999999999999996 instead of 0.7), traced the issue to how the spreadsheet engine computed each value, corrected the rounding logic, and added an automated test to catch future regressions, merged after seven rounds of review and later adopted into a downstream release.",
+                  "Diagnosed and fixed bugs that affected multiple LibreOffice applications at once (Writer, Calc, and Impress) by tracing how a single change rippled through the rendering, interface, and document-handling layers."
                 ]
               }
             ]
@@ -90,27 +90,27 @@
           "**Chain Lens - Bitcoin Transaction & Block Visualizer** [link](https://github.com/MeloveGupta/chain-lens-bitcoin-transaction-visualizer)",
           {
             "list": [
-              "Implemented a low-level Bitcoin parser for SegWit (BIP-141), Taproot (BIP-341), and legacy P2PKH/P2SH/P2WPKH/P2WSH script types by decoding raw blockchain binary data with no external APIs.",
-              "Validated block integrity via Merkle tree construction and root-hash verification against block headers, exposed the same parsing engine through a CLI, REST API, and web visualizer."
+              "Built a Bitcoin transaction parser from scratch that reads raw blockchain data byte-by-byte with no external libraries, supporting all major transaction formats, modern ones like SegWit and Taproot, plus older legacy formats.",
+              "Verified block data hadn't been tampered with by rebuilding its cryptographic hash structure and checking it against the block header; made the parser usable three ways, a command-line tool, a REST API, and a web-based visualizer."
             ]
           },
           "**Pramaan - Citation-Grounded RAG System for Indian Law** [link](https://github.com/MeloveGupta/legal-rag)",
           {
             "list": [
-              "Built a hybrid retrieval pipeline (BM25 + dense vector search via BAAI/bge-large-en-v1.5) fused with Reciprocal Rank Fusion and cross-encoder reranking, grounding LLM responses in citation-verifiable chunks across a 20-document corpus of Indian statutes.",
-              "Designed a 122-question evaluation harness benchmarking 4 LLMs on answer rate, refusal precision, and citation accuracy, wired into a GitHub Actions pipeline that gates merges on quality regression."
+              "Built a search system that combines traditional keyword search with AI-based semantic search, then merges and re-ranks the results for accuracy, ensuring every AI-generated answer is backed by a verifiable citation from a 20-document set of Indian law.",
+              "Designed a 122-question test suite to benchmark 4 different AI models on accuracy and reliability, wired into an automated pipeline that blocks any change from being merged if it makes answers less accurate."
             ]
           },
           "**Safe PSBT Transaction Builder** [link](https://github.com/MeloveGupta/safe-psbt-transaction-builder)",
           {
             "list": [
-              "Built a BIP-174 (PSBT)-compliant transaction builder with coin selection, RBF, and locktime support using bitcoinjs-lib, wrote 15+ unit tests covering input/output construction, signing workflows, and serialization correctness."
+              "Built a Bitcoin transaction builder, following the standard PSBT format, that supports fee-bumping, scheduled transactions, and smart coin selection; wrote 15+ tests covering the full transaction lifecycle from construction to signing."
             ]
           },
           "**Card Drawer - Web3 dApp** [link](https://github.com/MeloveGupta/flare-x-risein)",
           {
             "list": [
-              "Architected a full-stack dApp in Next.js/TypeScript with a Solidity smart contract on the Flare Coston2 testnet - wallet connection, on-chain transaction dispatch, and reactive UI state over asynchronous confirmation flows."
+              "Built a full-stack blockchain app (Next.js/TypeScript front end, Solidity smart contract on a test network) that connects to a user's crypto wallet and keeps the interface responsive while transactions confirm on-chain."
             ]
           }
         ]
@@ -138,7 +138,7 @@
             "title": "Polaris School of Technology, Bengaluru",
             "role": "Computer Science Engineering",
             "body": [
-              "2025 - Present"
+              "2025 - 2029"
             ]
           }
         ]
