@@ -34,8 +34,8 @@
           "tz": "Asia/Kolkata"
         },
         "intro": [
-          "a software developer and full-stack developer",
-          "i'm also a CS undergrad student and i spend most of my free time inside codebases that i didn't write. over the past year that's meant a floating-point bug in LibreOffice organization and an instrumentation watcher for CNCF's OpenTelemetry organization"
+          "I'm a Software and a Full-Stack Developer",
+          "I'm also a CS undergrad student and I spend most of my free time inside codebases that I didn't write. Over the past year that's meant fixing a floating-point bug in LibreOffice organization and building an instrumentation watcher for CNCF's OpenTelemetry organization"
         ]
       }
     },
