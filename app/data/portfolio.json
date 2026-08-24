@@ -34,7 +34,7 @@
           "tz": "Asia/Kolkata"
         },
         "intro": [
-          "I'm a {Software} and a {Full-Stack Developer}",
+          "I'm a {Software} and a {Full-Stack} Developer...",
           "I'm also a CS undergrad student and I spend most of my free time inside codebases that I didn't write. Over the past year that's meant fixing a floating-point bug in LibreOffice and building an instrumentation watcher for CNCF's OpenTelemetry organization..."
         ]
       }
