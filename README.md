@@ -26,7 +26,7 @@ This project is a modern, single-source-of-truth portfolio built for **Melove Gu
   - **Human Mode:** Sleek visual UI featuring glassmorphism elements, dark mode toggles, expandable experience cards, and interactive tech stack categories.
   - **Agent Mode:** Instant single-click toggle rendering the entire portfolio as machine-readable Markdown for LLMs and scrapers.
 - **Single Source of Truth:** 100% of all personal content, experience history, projects, skills, education, and links live strictly in [`app/data/portfolio.json`](app/data/portfolio.json).
-- **Open Source & Projects Spotlight:** Built-in section models showcasing contributions to **CNCF OpenTelemetry** and **LibreOffice**, low-level **Bitcoin byte-parsers**, and **Citation-Grounded Legal RAG** architectures.
+- **Open Source & Projects Spotlight:** Built-in section models showcasing contributions to **CNCF OpenTelemetry** and **LibreOffice**, low-level **Bitcoin byte-parsers**, and **Pramaan** (answers about Indian law, with checked quotes).
 - **GitHub Activity Calendar:** Interactive contribution heatmaps powered by `react-github-calendar`.
 - **Theme-Aware QR Code Modal:** Embedded modal in the floating island navbar generating real-time shareable QR codes that maintain user theme preferences across devices.
 - **SEO & AI Integration:** Automated dynamic sitemap (`sitemap.xml`), crawler configuration (`robots.txt`), OpenGraph meta cards, and structured [`llm.txt`](public/llm.txt).

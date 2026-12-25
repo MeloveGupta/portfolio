@@ -3,7 +3,7 @@ Software Engineer
 
 ## About
 
-I'm a CS undergrad student who spends most of his free time inside codebases that I didn't write. Over the past year that's meant a floating-point bug in LibreOffice, an instrumentation watcher for CNCF's OpenTelemetry organization, a Bitcoin block parser built from raw bytes, and a citation-grounded RAG system for Indian Law.
+I'm a CS undergrad student who spends most of his free time inside codebases that I didn't write. Over the past year that's meant a floating-point bug in LibreOffice, an instrumentation watcher for CNCF's OpenTelemetry organization, a Bitcoin block parser built from raw bytes, and a site that answers questions about Indian law with checked quotes.
 
 What I am good at right now is making systems technically correct, parsers that handle edge cases, retrieval pipelines that don't hallucinate citations, code that survives review from people who've maintained a project for a decade.
 
@@ -17,30 +17,48 @@ https://github.com/open-telemetry/opentelemetry-ecosystem-explorer
 - Fixed a Faro SDK defect that unconditionally routed telemetry to a hardcoded production collector during local development, eliminating CORS failures across every application route.
 - Built a JavaScript instrumentation watcher from scratch, mirroring the existing Java and Collector watcher architectures to produce 46 registry entries, iterated through 16 rounds of maintainer review before merge.
 - Diagnosed a component-card overflow on mobile viewports via DevTools, traced it to an unconstrained grid layout, and shipped a targeted fix.
-- Authored contributor onboarding docs covering watcher architecture, CI wiring, merged 22+ PRs total while collaborating directly with CNCF maintainers at Grafana Labs.
+- Authored contributor onboarding docs covering watcher architecture, CI wiring, had all 31 PRs merged while collaborating directly with CNCF maintainers at Grafana Labs.
 
 ### LibreOffice
 **Open Source Contributor**
 https://gerrit.libreoffice.org/q/owner:meloovegupta@gmail.com
 
-- Fixed tdf#55960, a Calc bug open since 2012 where linear-sequence auto-fill accumulated IEEE 754 floating-point drift in nStartVal + nStepValue * nIndex (e.g., returning 0.6999999999999996 instead of 0.7) applied rtl::math::approxValue() to snap computed values to expected results and added a regression unit test, merged across two files after seven patch sets and later cherry-picked into a downstream release branch.
+- Fixed tdf#55960, a Calc bug open since 2012 where linear-sequence auto-fill accumulated IEEE 754 floating-point drift in nStartVal + nStepValue * nIndex (e.g., returning 0.69999999999999996 instead of 0.7) applied rtl::math::approxValue() to snap computed values to expected results and added a regression unit test, merged across two files after seven patch sets and included in LibreOffice 26.8. Fix: https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919
 - Diagnosed cross-component regressions across Writer, Calc, and Impress by tracing execution paths through the rendering engine, UI toolkit, and document model before scoping and submitting fixes.
 
 ## In Between These Experiences
 
 ### Projects
 
+**Cardia - Heart Scan Analysis for Lab Research**
+https://github.com/cardia-gvsu/cardia
+
+- Co-built, in a two-person team, a research tool that measures how much of a heart was damaged by a heart attack, using scans of heart slices from lab studies. A neural network gives the measurement, and two simpler methods check it.
+- Includes a 3D heart, lessons, and quizzes that teach the science behind the measurement. It is a tool for lab research, not for treating patients.
+
+**Pramaan - Answers About Indian Law, With Proof**
+https://askpramaan.vercel.app
+https://github.com/MeloveGupta/legal-rag
+
+- Built a site that answers questions about Indian law in plain words. Every statement comes with a section number and an exact quote, and code checks each quote against the text of the Act before the answer is shown.
+- Covers 825 central Acts and the Constitution, and says so when they don't answer the question.
+
+**Plumb - Finds Missing Money in Seller Payouts**
+https://github.com/MeloveGupta/plumb
+
+- Built a tool for online marketplaces that compares what sellers should have been paid, what the payment company sent, and what reached the bank, then flags money that doesn't match.
+- In a test on 200 generated records, it found all 56 planted errors with no false alarms.
+
+**Agent Jail - Keeps AI Agents Within Their Limits**
+https://github.com/MeloveGupta/agent-jail
+
+- Built a demo in which an AI agent tries to delete or leak customer data, and written rules (AWS Cedar) block each action before it runs. The scenarios are scripted, and the rules can be edited live.
+
 **Chain Lens - Bitcoin Transaction & Block Visualizer**
 https://github.com/MeloveGupta/chain-lens-bitcoin-transaction-visualizer
 
 - Implemented a low-level Bitcoin parser for SegWit (BIP-141), Taproot (BIP-341), and legacy P2PKH/P2SH/P2WPKH/P2WSH script types by decoding raw blockchain binary data with no external APIs.
 - Validated block integrity via Merkle tree construction and root-hash verification against block headers, exposed the same parsing engine through a CLI, REST API, and web visualizer.
-
-**Pramaan - Citation-Grounded RAG System for Indian Law**
-https://github.com/MeloveGupta/legal-rag
-
-- Built a hybrid retrieval pipeline (BM25 + dense vector search via BAAI/bge-large-en-v1.5) fused with Reciprocal Rank Fusion and cross-encoder reranking, grounding LLM responses in citation-verifiable chunks across a 20-document corpus of Indian statutes.
-- Designed a 122-question evaluation harness benchmarking 4 LLMs on answer rate, refusal precision, and citation accuracy, wired into a GitHub Actions pipeline that gates merges on quality regression.
 
 **Safe PSBT Transaction Builder**
 https://github.com/MeloveGupta/safe-psbt-transaction-builder
@@ -66,7 +84,7 @@ I'm working on a loop where a behavior entry gives the Copilot context, the Copi
 
 ### Polaris School of Technology, Bengaluru
 **Computer Science Engineering**
-2025 - Present
+2025 - 2029
 
 ## Extra-Curricular Activities
 
@@ -84,7 +102,7 @@ C++, Python, Java, JavaScript, TypeScript, Node.js, Express, Django, Flask, Reac
 
 ## Get in Touch
 
-Connect with me on LinkedIn or shoot an email at meloovegupta@gmail.com.
+Connect with me on LinkedIn or shoot an email at melovegupta0406@gmail.com.
 
 ---
 
