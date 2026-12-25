@@ -44,7 +44,7 @@ This project is a modern, single-source-of-truth portfolio built for **Melove Gu
 ### Project Directory Structure
 
 ```
-my-portfolio/
+portfolio/
 ├── app/
 │   ├── components/
 │   │   ├── sections/                 # Modular section UI components
@@ -87,8 +87,8 @@ Ensure you have [Node.js](https://nodejs.org) (v18.0 or higher) and `npm` instal
 
 1. **Clone the repository:**
    ```bash
-   git clone git@github.com:MeloveGupta/meloove-portfolio.git
-   cd meloove-portfolio/my-portfolio
+   git clone git@github.com:MeloveGupta/portfolio.git
+   cd portfolio
    ```
 
 2. **Install dependencies:**
