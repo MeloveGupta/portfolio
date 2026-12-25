@@ -67,14 +67,31 @@
             "name": "LibreOffice",
             "logo": "/libreoffice.jpg",
             "role": "Open Source Contributor",
-            "link": "https://gerrit.libreoffice.org/q/owner:meloovegupta@gmail.com",
+            "link": "https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919",
             "body": [
               {
                 "list": [
-                  "Fixed a 13-year-old bug (tdf#55960) in LibreOffice Calc where auto-filling a column with a repeating number pattern produced tiny rounding errors instead of clean values (e.g., 0.69999999999999996 instead of 0.7), traced the issue to how the spreadsheet engine computed each value, corrected the rounding logic, and added an automated test to catch future regressions, merged after seven rounds of review and included in LibreOffice 26.8. [See the fix](https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919)",
+                  "Fixed a 13-year-old bug (tdf#55960) in LibreOffice Calc where auto-filling a column with a repeating number pattern produced tiny rounding errors instead of clean values (e.g., 0.69999999999999996 instead of 0.7), traced the issue to how the spreadsheet engine computed each value, corrected the rounding logic, and added an automated test to catch future regressions, merged after seven rounds of review and included in LibreOffice 26.8.",
                   "Diagnosed and fixed bugs that affected multiple LibreOffice applications at once (Writer, Calc, and Impress) by tracing how a single change rippled through the rendering, interface, and document-handling layers."
                 ]
               }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "project",
+      "title": "Research",
+      "data": {
+        "name": "Cardia",
+        "link": "https://github.com/cardia-gvsu/cardia",
+        "subtitle": "Heart scan analysis for lab research · In progress",
+        "body": [
+          {
+            "list": [
+              "Building, in a two-person team, a research tool that measures how much of a heart was damaged by a heart attack, using scans of heart slices from lab studies. A neural network gives the measurement, and two simpler methods check it.",
+              "Includes a 3D heart, lessons, and quizzes that teach the science behind the measurement. It is a tool for lab research, not for treating patients."
             ]
           }
         ]
@@ -87,31 +104,11 @@
         "heading": "Projects",
         "collapsedHeight": "max-h-48",
         "body": [
-          "**Cardia - Heart Scan Analysis for Lab Research** [link](https://github.com/cardia-gvsu/cardia)",
-          {
-            "list": [
-              "Co-built, in a two-person team, a research tool that measures how much of a heart was damaged by a heart attack, using scans of heart slices from lab studies. A neural network gives the measurement, and two simpler methods check it.",
-              "Includes a 3D heart, lessons, and quizzes that teach the science behind the measurement. It is a tool for lab research, not for treating patients."
-            ]
-          },
           "**Pramaan - Answers About Indian Law, With Proof** [live](https://askpramaan.vercel.app) [code](https://github.com/MeloveGupta/legal-rag)",
           {
             "list": [
               "Built a site that answers questions about Indian law in plain words. Every statement comes with a section number and an exact quote, and code checks each quote against the text of the Act before the answer is shown.",
               "Covers 825 central Acts and the Constitution, and says so when they don't answer the question."
-            ]
-          },
-          "**Plumb - Finds Missing Money in Seller Payouts** [link](https://github.com/MeloveGupta/plumb)",
-          {
-            "list": [
-              "Built a tool for online marketplaces that compares what sellers should have been paid, what the payment company sent, and what reached the bank, then flags money that doesn't match.",
-              "In a test on 200 generated records, it found all 56 planted errors with no false alarms."
-            ]
-          },
-          "**Agent Jail - Keeps AI Agents Within Their Limits** [link](https://github.com/MeloveGupta/agent-jail)",
-          {
-            "list": [
-              "Built a demo in which an AI agent tries to delete or leak customer data, and written rules (AWS Cedar) block each action before it runs. The scenarios are scripted, and the rules can be edited live."
             ]
           },
           "**Chain Lens - Bitcoin Transaction & Block Visualizer** [link](https://github.com/MeloveGupta/chain-lens-bitcoin-transaction-visualizer)",
@@ -133,19 +130,6 @@
               "Built a full-stack blockchain app (Next.js/TypeScript front end, Solidity smart contract on a test network) that connects to a user's crypto wallet and keeps the interface responsive while transactions confirm on-chain."
             ]
           }
-        ]
-      }
-    },
-    {
-      "type": "project",
-      "title": "Work in Progress",
-      "data": {
-        "name": "Parent Copilot for Autism",
-        "subtitle": "",
-        "body": [
-          "Professional autism support is expensive, scarce, and confined to sessions. But the situations parents actually need help with are things like a meltdown before school, a routine that suddenly stops working, or a new environment the child can’t process. The parent is often the most important person in the whole support system, and the one with the least continuous support.",
-          "Most tools in this space treat behavior tracking, visual schedules, and parent guidance as three separate apps. I think there should be 3 ways of interacting with one longitudinal record of a child.",
-          "I'm working on a loop where a behavior entry gives the Copilot context, the Copilot surfaces a pattern, and the parent adjusts a routine based on that."
         ]
       }
     },

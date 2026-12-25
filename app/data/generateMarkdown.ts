@@ -51,23 +51,21 @@ export function generateMarkdown(data: PortfolioData, time: string): string {
     parts.push(`## ${experience.title}\n\n${[featured, ...previous].map(entry).join("\n\n")}`);
   }
 
-  // In Between These Experiences (and any other narrative card)
-  const card = find(sections, "expandableCard");
-  if (card) {
-    parts.push(`## ${card.title}\n\n### ${card.data.heading}\n\n${blocks(card.data.body)}`);
-  }
-
-  // Coolest Experiment (project)
-  const project = find(sections, "project");
-  if (project) {
-    const p = project.data;
-    const lines = [`## ${project.title}`, "", `### ${p.name}`];
-    if (p.subtitle) lines.push(`**${p.subtitle}**`);
-    if (p.link) lines.push(`[${p.link}](${p.link})`);
-    lines.push("", blocks(p.body));
-    if (p.stats?.length) lines.push("", p.stats.map((s) => `- ${s.value} ${s.label}`).join("\n"));
-    if (p.footerLink) lines.push("", `${p.footerLink.label}: [${p.footerLink.url}](${p.footerLink.url})`);
-    parts.push(lines.join("\n"));
+  // Projects and narrative cards (there can be several of each), in page order
+  for (const section of sections) {
+    if (section.type === "expandableCard") {
+      const card = section.data;
+      parts.push(`## ${section.title}\n\n### ${card.heading}\n\n${blocks(card.body)}`);
+    } else if (section.type === "project") {
+      const p = section.data;
+      const lines = [`## ${section.title}`, "", `### ${p.name}`];
+      if (p.subtitle) lines.push(`**${p.subtitle}**`);
+      if (p.link) lines.push(`[${p.link}](${p.link})`);
+      lines.push("", blocks(p.body));
+      if (p.stats?.length) lines.push("", p.stats.map((s) => `- ${s.value} ${s.label}`).join("\n"));
+      if (p.footerLink) lines.push("", `${p.footerLink.label}: [${p.footerLink.url}](${p.footerLink.url})`);
+      parts.push(lines.join("\n"));
+    }
   }
 
   // Education

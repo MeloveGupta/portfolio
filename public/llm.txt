@@ -21,20 +21,24 @@ https://github.com/open-telemetry/opentelemetry-ecosystem-explorer
 
 ### LibreOffice
 **Open Source Contributor**
-https://gerrit.libreoffice.org/q/owner:meloovegupta@gmail.com
+https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919
 
-- Fixed tdf#55960, a Calc bug open since 2012 where linear-sequence auto-fill accumulated IEEE 754 floating-point drift in nStartVal + nStepValue * nIndex (e.g., returning 0.69999999999999996 instead of 0.7) applied rtl::math::approxValue() to snap computed values to expected results and added a regression unit test, merged across two files after seven patch sets and included in LibreOffice 26.8. Fix: https://github.com/LibreOffice/core/commit/db50c5688b39565dd9cebcab2ca6658c4d2a1919
+- Fixed tdf#55960, a Calc bug open since 2012 where linear-sequence auto-fill accumulated IEEE 754 floating-point drift in nStartVal + nStepValue * nIndex (e.g., returning 0.69999999999999996 instead of 0.7) applied rtl::math::approxValue() to snap computed values to expected results and added a regression unit test, merged across two files after seven patch sets and included in LibreOffice 26.8.
 - Diagnosed cross-component regressions across Writer, Calc, and Impress by tracing execution paths through the rendering engine, UI toolkit, and document model before scoping and submitting fixes.
+
+## Research
+
+### Cardia
+**Heart scan analysis for lab research**
+*In progress*
+https://github.com/cardia-gvsu/cardia
+
+- Building, in a two-person team, a research tool that measures how much of a heart was damaged by a heart attack, using scans of heart slices from lab studies. A neural network gives the measurement, and two simpler methods check it.
+- Includes a 3D heart, lessons, and quizzes that teach the science behind the measurement. It is a tool for lab research, not for treating patients.
 
 ## In Between These Experiences
 
 ### Projects
-
-**Cardia - Heart Scan Analysis for Lab Research**
-https://github.com/cardia-gvsu/cardia
-
-- Co-built, in a two-person team, a research tool that measures how much of a heart was damaged by a heart attack, using scans of heart slices from lab studies. A neural network gives the measurement, and two simpler methods check it.
-- Includes a 3D heart, lessons, and quizzes that teach the science behind the measurement. It is a tool for lab research, not for treating patients.
 
 **Pramaan - Answers About Indian Law, With Proof**
 https://askpramaan.vercel.app
@@ -42,17 +46,6 @@ https://github.com/MeloveGupta/legal-rag
 
 - Built a site that answers questions about Indian law in plain words. Every statement comes with a section number and an exact quote, and code checks each quote against the text of the Act before the answer is shown.
 - Covers 825 central Acts and the Constitution, and says so when they don't answer the question.
-
-**Plumb - Finds Missing Money in Seller Payouts**
-https://github.com/MeloveGupta/plumb
-
-- Built a tool for online marketplaces that compares what sellers should have been paid, what the payment company sent, and what reached the bank, then flags money that doesn't match.
-- In a test on 200 generated records, it found all 56 planted errors with no false alarms.
-
-**Agent Jail - Keeps AI Agents Within Their Limits**
-https://github.com/MeloveGupta/agent-jail
-
-- Built a demo in which an AI agent tries to delete or leak customer data, and written rules (AWS Cedar) block each action before it runs. The scenarios are scripted, and the rules can be edited live.
 
 **Chain Lens - Bitcoin Transaction & Block Visualizer**
 https://github.com/MeloveGupta/chain-lens-bitcoin-transaction-visualizer
@@ -69,16 +62,6 @@ https://github.com/MeloveGupta/safe-psbt-transaction-builder
 https://github.com/MeloveGupta/flare-x-risein
 
 - Architected a full-stack dApp in Next.js/TypeScript with a Solidity smart contract on the Flare Coston2 testnet - wallet connection, on-chain transaction dispatch, and reactive UI state over asynchronous confirmation flows.
-
-## Work in Progress
-
-### Parent Copilot for Autism
-
-Professional autism support is expensive, scarce, and confined to sessions. But the situations parents actually need help with are things like a meltdown before school, a routine that suddenly stops working, or a new environment the child can't process. The parent is often the most important person in the whole support system, and the one with the least continuous support.
-
-Most tools in this space treat behavior tracking, visual schedules, and parent guidance as three separate apps. I think there should be 3 ways of interacting with one longitudinal record of a child.
-
-I'm working on a loop where a behavior entry gives the Copilot context, the Copilot surfaces a pattern, and the parent adjusts a routine based on that.
 
 ## Education
 
